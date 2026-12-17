@@ -1,2 +1,3 @@
-# topic
-This is Tic Tac Toe Game built on html css and javascript language.
+# Topic
+This is Tic Tac Toe Game built on HTML CSS and JavaScript language.
+This is my first JS mini project.
